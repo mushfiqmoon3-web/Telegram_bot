@@ -1,0 +1,76 @@
+{
+  "6251161332": {
+    "unlocked_matches": [
+      "b9db93574da4bcd47cdbe78b8d9ee67d",
+      "a9375238cee3d65691452816c2133cb7",
+      "be02c19083e699b3471490a1f67899b5",
+      "4e5de6e49c347d459fb3c3a3ec88d01f",
+      "aa4b3346bf5700e0bcce3f0d2243c745",
+      "a21037b543d4b8320752285c98922cbf",
+      "b89fc72eb8a865ef238b907592ed4dcf",
+      "d9cc5bd6642b0cc4f70ca0363bc1c5e2",
+      "1b13868c27e86627fb5f4155752877b9",
+      "c6f2e5e975ba54220358f1873fdae722",
+      "7f42c43e871a3b2ea97b1e213535b7ed"
+    ],
+    "purchases": [
+      {
+        "match_id": "b9db93574da4bcd47cdbe78b8d9ee67d",
+        "payment_method": "free",
+        "unlocked_at": "2026-01-17T22:12:34.833972"
+      },
+      {
+        "match_id": "a9375238cee3d65691452816c2133cb7",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-17T23:00:56.427123"
+      },
+      {
+        "match_id": "be02c19083e699b3471490a1f67899b5",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-17T23:01:28.484016"
+      },
+      {
+        "match_id": "4e5de6e49c347d459fb3c3a3ec88d01f",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-17T23:05:02.116694"
+      },
+      {
+        "match_id": "aa4b3346bf5700e0bcce3f0d2243c745",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:08:50.889147"
+      },
+      {
+        "match_id": "a21037b543d4b8320752285c98922cbf",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:28:41.932984"
+      },
+      {
+        "match_id": "b89fc72eb8a865ef238b907592ed4dcf",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:30:22.299491"
+      },
+      {
+        "match_id": "d9cc5bd6642b0cc4f70ca0363bc1c5e2",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:34:13.078351"
+      },
+      {
+        "match_id": "1b13868c27e86627fb5f4155752877b9",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:41:43.601391"
+      },
+      {
+        "match_id": "c6f2e5e975ba54220358f1873fdae722",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T21:59:19.831336"
+      },
+      {
+        "match_id": "7f42c43e871a3b2ea97b1e213535b7ed",
+        "payment_method": "stripe",
+        "unlocked_at": "2026-01-19T22:14:02.570400"
+      }
+    ],
+    "used_free_outcome": true,
+    "free_outcome_used_at": "2026-01-17T22:12:34.857476"
+  }
+}
